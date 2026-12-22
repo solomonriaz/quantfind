@@ -1,0 +1,171 @@
+{
+  "vectors": 100000,
+  "numbers": 64,
+  "bytes_uncompressed": 256,
+  "in groups": {
+    "exact_ms": 0.727,
+    "8 parts": {
+      "bytes_per_vector": 13.5,
+      "searches": [
+        {
+          "cells": 1,
+          "checked": 0,
+          "found": 0.366,
+          "looked_at": 0.0057,
+          "ms": 0.06
+        },
+        {
+          "cells": 1,
+          "checked": 100,
+          "found": 0.908,
+          "looked_at": 0.0057,
+          "ms": 0.073
+        },
+        {
+          "cells": 4,
+          "checked": 0,
+          "found": 0.378,
+          "looked_at": 0.0276,
+          "ms": 0.222
+        },
+        {
+          "cells": 4,
+          "checked": 100,
+          "found": 0.97,
+          "looked_at": 0.0276,
+          "ms": 0.236
+        },
+        {
+          "cells": 16,
+          "checked": 0,
+          "found": 0.378,
+          "looked_at": 0.1029,
+          "ms": 0.833
+        },
+        {
+          "cells": 16,
+          "checked": 100,
+          "found": 0.983,
+          "looked_at": 0.1029,
+          "ms": 0.845
+        }
+      ]
+    },
+    "16 parts": {
+      "bytes_per_vector": 21.5,
+      "searches": [
+        {
+          "cells": 1,
+          "checked": 0,
+          "found": 0.569,
+          "looked_at": 0.0057,
+          "ms": 0.086
+        },
+        {
+          "cells": 1,
+          "checked": 100,
+          "found": 0.92,
+          "looked_at": 0.0057,
+          "ms": 0.098
+        },
+        {
+          "cells": 4,
+          "checked": 0,
+          "found": 0.595,
+          "looked_at": 0.0276,
+          "ms": 0.335
+        },
+        {
+          "cells": 4,
+          "checked": 100,
+          "found": 0.984,
+          "looked_at": 0.0276,
+          "ms": 0.347
+        },
+        {
+          "cells": 16,
+          "checked": 0,
+          "found": 0.602,
+          "looked_at": 0.1029,
+          "ms": 1.268
+        },
+        {
+          "cells": 16,
+          "checked": 100,
+          "found": 1.0,
+          "looked_at": 0.1029,
+          "ms": 1.271
+        }
+      ]
+    }
+  },
+  "share_of_the_spread_lost": {
+    "as they are": 0.2102,
+    "turned": 0.1808,
+    "spread left inside the cells": 0.4004
+  },
+  "only noise": {
+    "exact_ms": 0.659,
+    "16 parts": {
+      "bytes_per_vector": 21.5,
+      "searches": [
+        {
+          "cells": 1,
+          "checked": 0,
+          "found": 0.056,
+          "looked_at": 0.0043,
+          "ms": 0.081
+        },
+        {
+          "cells": 1,
+          "checked": 100,
+          "found": 0.056,
+          "looked_at": 0.0043,
+          "ms": 0.09
+        },
+        {
+          "cells": 4,
+          "checked": 0,
+          "found": 0.148,
+          "looked_at": 0.0172,
+          "ms": 0.279
+        },
+        {
+          "cells": 4,
+          "checked": 100,
+          "found": 0.16,
+          "looked_at": 0.0172,
+          "ms": 0.292
+        },
+        {
+          "cells": 16,
+          "checked": 0,
+          "found": 0.296,
+          "looked_at": 0.069,
+          "ms": 1.083
+        },
+        {
+          "cells": 16,
+          "checked": 100,
+          "found": 0.39,
+          "looked_at": 0.069,
+          "ms": 1.097
+        },
+        {
+          "cells": 64,
+          "checked": 0,
+          "found": 0.415,
+          "looked_at": 0.2756,
+          "ms": 4.292
+        },
+        {
+          "cells": 64,
+          "checked": 100,
+          "found": 0.747,
+          "looked_at": 0.2756,
+          "ms": 4.319
+        }
+      ]
+    }
+  }
+}
